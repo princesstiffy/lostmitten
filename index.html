@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Lost Mitten's Adventure</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main class="game-screen">
+
+    <!-- bg -->
+    <div class="scene-background"></div>
+    <div class="vignette"></div>
+    <!-- border -->
+    <img
+    src="assets/images/xmas-border.png"
+    class="xmas-border-image"
+    alt="">
+<div id="character-container" class="character-container" hidden></div>
+
+    <!-- audio settings -->
+    <div class="audio-settings">
+        <button id="audio-settings-button" aria-label="Open audio settings">
+            ♫
+        </button>
+
+    <div class="audio-settings-panel" id="audio-settings-panel" hidden>
+
+        <h3>Sound Settings</h3>
+        <div class="volume-control">
+            <label for="music-volume">Music</label>
+            <input
+                type="range"
+                id="music-volume"
+                min="0"
+                max="100"
+                value="25"
+            >
+        </div>
+        <div class="volume-control">
+            <label for="effects-volume">Sound Effects</label>
+            <input
+                type="range"
+                id="effects-volume"
+                min="0"
+                max="100"
+                value="50"
+            >
+        </div>
+    </div>
+
+    </div>
+
+    <!-- start screen -->
+    <section class="start-screen" id="start-screen">
+        <div class="title-content">
+
+            <h1>The Lost Mitten's<br>Adventure</h1>
+
+            <p class="creator-name">
+                A story by Tiffany Rubio
+            </p>
+
+            <button id="start-button">
+                Begin Story
+            </button>
+
+        </div>
+    </section>
+
+    <!-- dialogue -->
+    <section class="dialogue-box" id="dialogue-box">
+        <p id="dialogue-text"></p>
+        <button id="continue-button">
+            Continue
+        </button>
+
+    </section>
+
+    <!-- choices -->
+    <section id="choices-container"
+             class="choices-container"
+             hidden>
+    </section>
+
+
+
+<!-- ending screen -->
+<section class="ending-screen" id="ending-screen" hidden>
+    <div class="title-content">
+
+        <h1>The End</h1>
+
+        <p class="creator-name">
+            Thank you for reading!
+        </p>
+
+        <button id="replay-button">
+            Play Again
+        </button>
+
+    </div>
+
+</section>
+
+</main>
+
+    <script src="script.js"></script>
+    <script src="https://app.embed.im/snow.js" defer></script>
+
+</body>
+</html>
